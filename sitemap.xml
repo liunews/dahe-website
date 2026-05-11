@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://dahe.news/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://dahe.news/pages/about.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://dahe.news/pages/contact.html</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://dahe.news/pages/blog.html</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://dahe.news/pages/services-building.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://dahe.news/pages/services-power.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://dahe.news/pages/services-finance.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://dahe.news/pages/services-cert.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://dahe.news/pages/services-honor.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://dahe.news/pages/services-net.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+</urlset>
